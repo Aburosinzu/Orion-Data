@@ -2719,12 +2719,12 @@
   },
   {
     "username": "BadAlias",
-    "xp": 1550,
-    "level": 11,
+    "xp": 1750,
+    "level": 12,
     "title": "Veteran",
     "class": "Warrior",
     "avatar_url": "https://api.dicebear.com/9.x/bottts/svg?seed=Mecha&backgroundColor=c0aede",
-    "last_updated": 1797793635257
+    "last_updated": 1798212807652
   },
   {
     "username": "icytesting",
